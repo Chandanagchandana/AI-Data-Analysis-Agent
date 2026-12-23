@@ -1,0 +1,12 @@
+
+OrderID,Product,Category,Quantity,Price,Region,Month
+101,Laptop,Electronics,2,50000,South,January
+102,Mouse,Accessories,5,500,North,January
+103,Keyboard,Accessories,3,1200,East,February
+104,Mobile,Electronics,4,20000,West,February
+105,Monitor,Electronics,2,12000,South,March
+106,Mouse,Accessories,10,500,East,March
+107,Laptop,Electronics,1,50000,North,April
+108,Keyboard,Accessories,6,1200,West,April
+109,Mobile,Electronics,3,20000,South,May
+110,Monitor,Electronics,4,12000,North,May
