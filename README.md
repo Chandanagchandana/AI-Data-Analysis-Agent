@@ -75,7 +75,7 @@ AI-Data-Analysis-Agent/
 ![Dashboard](screenshots/dashboard.png)
 
 ### Sales Visualizations
-![Visualizations](screenshots/visualizations.png)
+![Visualizations](screenshots/visualization.png)
 
 ### AI Data Analysis Agent
 ![AI Agent](screenshots/ai-agent.png)
