@@ -27,6 +27,19 @@ Users can upload CSV files, view important sales metrics, explore interactive ch
 - LangChain tool-calling agent
 - Dark-themed Streamlit dashboard
 
+
+## 📸 Project Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
+
+### Sales Data Visualizations
+![Sales Visualizations](screenshots/visualizations.png)
+
+### AI Data Analysis Agent
+![AI Agent](screenshots/ai-agent.png)
+
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
@@ -55,6 +68,17 @@ AI-Data-Analysis-Agent/
 ├── .gitignore
 └── README.md
 ```
+
+## 📸 Project Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard.png)
+
+### Sales Visualizations
+![Visualizations](screenshots/visualizations.png)
+
+### AI Data Analysis Agent
+![AI Agent](screenshots/ai-agent.png)
 
 ## ⚙️ Installation and Setup
 
